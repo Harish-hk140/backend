@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Product 1",
+    "price": 2000,
+    "image": "https://picsum.photos/id/1/200"
+  },
+  {
+    "id": 2,
+    "name": "Product 2",
+    "price": 2000,
+    "image": "https://picsum.photos/id/26/200"
+  },
+  {
+    "id": 3,
+    "name": "product 3",
+    "price": 3000,
+    "image": "https://picsum.photos/id/30/200"
+  },
+  {
+    "id": 4,
+    "name": "product 4",
+    "price": 3000,
+    "image": "https://picsum.photos/id/30/200"
+  }
+ 
+]
